@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "__AD__",
+    "slug": "__SLUG__",
+    "version": "1.0.0",
+    "orientation": "__YON__",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "__KIMLIK__",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "__BG__",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      },
+      "package": "__KIMLIK__"
+    },
+    "backgroundColor": "__BG__",
+    "plugins": [
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-3940256099942544~3347511713",
+          "iosAppId": "ca-app-pub-3940256099942544~1458002511",
+          "skAdNetworkItems": [
+            "cstr6suwn9.skadnetwork"
+          ]
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 160,
+          "resizeMode": "contain",
+          "backgroundColor": "__BG__"
+        }
+      ],
+      "expo-iap"
+    ]
+  }
+}

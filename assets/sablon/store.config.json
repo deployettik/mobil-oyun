@@ -1,0 +1,57 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "version": "1.0.0",
+    "copyright": "__YIL__ __YAYINCI__",
+    "categories": [
+      [
+        "GAMES",
+        "GAMES_SIMULATION",
+        "GAMES_STRATEGY"
+      ]
+    ],
+    "info": {
+      "tr": {
+        "title": "__AD__",
+        "subtitle": "ALT-BASLIK (en fazla 30 karakter)",
+        "description": "ACIKLAMA",
+        "keywords": [
+          "anahtar,kelimeler,virgulle,bosluksuz,toplam,100,karakter"
+        ],
+        "promoText": "TANITIM-METNI (en fazla 170 karakter; inceleme olmadan değiştirilebilir)",
+        "privacyPolicyUrl": "https://ORNEK-ADRES/gizlilik.html",
+        "supportUrl": "https://ORNEK-ADRES/"
+      }
+    },
+    "advisory": {
+      "alcoholTobaccoOrDrugUseOrReferences": "NONE",
+      "contests": "NONE",
+      "gambling": false,
+      "gamblingSimulated": "NONE",
+      "horrorOrFearThemes": "NONE",
+      "matureOrSuggestiveThemes": "NONE",
+      "medicalOrTreatmentInformation": "NONE",
+      "profanityOrCrudeHumor": "NONE",
+      "sexualContentGraphicAndNudity": "NONE",
+      "sexualContentOrNudity": "NONE",
+      "unrestrictedWebAccess": false,
+      "violenceCartoonOrFantasy": "NONE",
+      "violenceRealistic": "NONE",
+      "violenceRealisticProlongedGraphicOrSadistic": "NONE",
+      "gunsOrOtherWeapons": "NONE",
+      "kidsAgeBand": null,
+      "ageRatingOverride": "NONE",
+      "koreaAgeRatingOverride": "NONE",
+      "lootBox": false,
+      "advertising": true,
+      "ageAssurance": false,
+      "healthOrWellnessTopics": false,
+      "messagingAndChat": false,
+      "parentalControls": false,
+      "userGeneratedContent": false
+    },
+    "release": {
+      "automaticRelease": false
+    }
+  }
+}
